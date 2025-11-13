@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Color_using_css/static/css/main.96f12e34.css",
+    "main.js": "/Color_using_css/static/js/main.a67c4bfb.js",
+    "index.html": "/Color_using_css/index.html",
+    "main.96f12e34.css.map": "/Color_using_css/static/css/main.96f12e34.css.map",
+    "main.a67c4bfb.js.map": "/Color_using_css/static/js/main.a67c4bfb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.96f12e34.css",
+    "static/js/main.a67c4bfb.js"
+  ]
+}
